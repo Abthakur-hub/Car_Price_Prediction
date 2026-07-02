@@ -1,3 +1,9 @@
+## 👨‍💻 Developed by
+**Abhishek Thakur**
+
+## 🌐 Live Demo
+https://car-price-prediction-ertl.onrender.com
+
 # 🚗 Car Price Prediction System
 
 A Machine Learning based web application that predicts the selling price of a car using user input features.
